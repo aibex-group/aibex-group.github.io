@@ -14,6 +14,7 @@ To get in touch, please write an email to Dr. Scius-Bertrand ([anna.scius-bertra
 - [Writer Identification and Handwriting Generation](/theses/peer-writer-identification-generation/)
 - [Structural Generation of HVAC Plans with the Assistance of Large Language Models](/theses/jungo-hvac-generation/)
 - [Semi-Automatic Extraction and Comparison of Signature Stroke Paths](/theses/peer-signature/)
+- [Enhancing Handwritten Text Recognition in Historical Documents Using Spectral Imaging](/theses/belen-htr-hsi/)
 
 
 **Currently taken**
@@ -21,6 +22,5 @@ To get in touch, please write an email to Dr. Scius-Bertrand ([anna.scius-bertra
 - [Adaptive Multi-Loss Balancing for Offline Handwritten Text Recognition](/theses/neto-multiloss-htr/)
 - [Writer Adaptation in Handwritten Text Recognition (HTR)](/theses/peer-wa/) 
 - [Web Application to work on HVAC Plans and their Simplified Graph Representation](/theses/jungo-hvac-web-app/)
-- [Enhancing Handwritten Text Recognition in Historical Documents Using Spectral Imaging](/theses/belen-htr-hsi/)
 - [Semantic Writer Identification for Historical Documents of Swiss Foreign Politics](/theses/peer-semantic-wi/)
 
