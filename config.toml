@@ -45,6 +45,11 @@ ignoreFiles = ['publications.md$']
   url    = "/projects/"
   weight = -70
 
+[[menu.main]]
+  name    = "Datasets"
+  pageRef = "/datasets"
+  weight  = -60
+
 
 
 

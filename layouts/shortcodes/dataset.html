@@ -1,0 +1,12 @@
+<section class="dataset">
+  {{ with index .Page.Params.previews (.Get 0) }}
+    <figure class="dataset-images">
+      {{ range . }}
+        <img src="{{ .src | relURL }}" alt="{{ .alt }}" width="{{ .width }}" height="{{ .height }}">
+      {{ end }}
+    </figure>
+  {{ end }}
+  <div class="dataset-details">
+    {{ .Inner | markdownify }}
+  </div>
+</section>

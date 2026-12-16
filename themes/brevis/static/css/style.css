@@ -214,6 +214,7 @@ h2
 .menu-section ul {
   justify-content: center;
   display: flex;
+  flex-wrap: wrap;
   align-items: stretch;
   margin: 0;
   padding: 0;
@@ -566,6 +567,52 @@ time
   main
   {
     padding: 1em;
+  }
+}
+
+.dataset {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.25rem;
+  margin: 1rem 0 1.5rem;
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  text-align: left;
+}
+
+.dataset-images {
+  flex: none;
+  margin: 0;
+  width: min(32%, 13rem);
+  display: grid;
+  gap: 0.4rem;
+}
+
+.dataset-images img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.dataset-details h2,
+.dataset-details h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1.3rem;
+}
+
+.dataset-details p {
+  margin: 0.5rem 0 0;
+}
+
+@media (max-width: 560px) {
+  .dataset {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+
+  .dataset-images {
+    width: min(100%, 13rem);
   }
 }
 
