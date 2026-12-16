@@ -15,10 +15,6 @@ previews:
       alt: German handwriting from Bullinger letter 6
       width: 820
       height: 65
-    - src: datasets/bullinger-7_00_r1l1.webp
-      alt: Handwritten greeting from Bullinger letter 7
-      width: 820
-      height: 183
     - src: datasets/bullinger-9_01_r1l10.webp
       alt: German handwriting from Bullinger letter 9
       width: 820
@@ -53,7 +49,8 @@ Marco Peer, Anna Scius-Bertrand, Patricia Scheurer, and Andreas Fischer · 2026
 
 A benchmark for handwritten text recognition and writer retrieval based on Heinrich Bullinger’s correspondence. It includes manuscript pages, transcribed lines, and writer and date metadata.
 
-[Download BullingerDB on Zenodo](https://zenodo.org/records/19728926) · [Read the BullingerDB paper](https://arxiv.org/abs/2605.30235)
+- [Download BullingerDB on Zenodo](https://zenodo.org/records/19728926)
+- [Read the paper](https://arxiv.org/abs/2605.30235)
 {{< /dataset >}}
 
 ## FKI datasets
@@ -67,7 +64,7 @@ Urs-Viktor Marti and Horst Bunke · 2002
 
 Scanned English handwriting with annotations at the form, line, and word levels.
 
-[Download IAM-DB on Zenodo](https://zenodo.org/records/19003721)
+- [Download IAM-DB on Zenodo](https://zenodo.org/records/19003721)
 {{< /dataset >}}
 
 {{< dataset "iam-ondb" >}}
@@ -77,7 +74,9 @@ Marcus Liwicki and Horst Bunke · 2005
 
 English handwriting captured as pen strokes on a whiteboard.
 
-**Coming soon on Zenodo.** [IAM-OnDB information from FKI](https://fki.tic.heia-fr.ch/databases/iam-on-line-handwriting-database)
+**Coming soon on Zenodo.**
+
+- [IAM-OnDB information from FKI](https://fki.tic.heia-fr.ch/databases/iam-on-line-handwriting-database)
 {{< /dataset >}}
 
 {{< dataset "iam-histdb" >}}
@@ -87,5 +86,7 @@ Andreas Fischer, Volkmar Frinken, Andreas Keller, Alicia Fornes, and Horst Bunke
 
 Handwritten historical manuscripts and reference transcriptions from the Saint Gall, Parzival, and Washington collections.
 
-**Coming soon on Zenodo.** [IAM-HistDB information from FKI](https://fki.tic.heia-fr.ch/databases/iam-historical-document-database)
+**Coming soon on Zenodo.**
+
+- [IAM-HistDB information from FKI](https://fki.tic.heia-fr.ch/databases/iam-historical-document-database)
 {{< /dataset >}}

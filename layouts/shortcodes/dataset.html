@@ -1,4 +1,7 @@
 <section class="dataset">
+  <div class="dataset-details">
+    {{ .Inner | markdownify }}
+  </div>
   {{ with index .Page.Params.previews (.Get 0) }}
     <figure class="dataset-images">
       {{ range . }}
@@ -6,7 +9,4 @@
       {{ end }}
     </figure>
   {{ end }}
-  <div class="dataset-details">
-    {{ .Inner | markdownify }}
-  </div>
 </section>
