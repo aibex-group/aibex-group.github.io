@@ -61,7 +61,7 @@ A benchmark for handwritten text recognition and writer retrieval based on Heinr
 {{< dataset "parzival" >}}
 ## Parzival Database
 
-Andreas Fischer, Andreas Keller, Volkmar Frinken, and Horst Bunke · 2009
+Andreas Fischer, Andreas Keller, Volkmar Frinken, and Horst Bunke · 2012
 
 Middle High German manuscript of *Parzival* from the 13th century. Part of the IAM Historical Document Database (IAM-HistDB).
 
