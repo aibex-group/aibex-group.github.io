@@ -61,7 +61,7 @@ A benchmark for handwritten text recognition and writer retrieval based on Heinr
 {{< dataset "parzival" >}}
 ## Parzival Database
 
-Andreas Fischer, Andreas Keller, Volkmar Frinken, and Horst Bunke · 2026
+Andreas Fischer, Andreas Keller, Volkmar Frinken, and Horst Bunke · 2009
 
 Middle High German manuscript of *Parzival* from the 13th century. Part of the IAM Historical Document Database (IAM-HistDB).
 
@@ -71,7 +71,7 @@ Middle High German manuscript of *Parzival* from the 13th century. Part of the I
 {{< dataset "washington" >}}
 ## Washington Database
 
-Andreas Fischer, Andreas Keller, Volkmar Frinken, and Horst Bunke · 2026
+Andreas Fischer, Andreas Keller, Volkmar Frinken, and Horst Bunke · 2012
 
 18th-century English handwriting from the George Washington Papers. Part of the IAM Historical Document Database (IAM-HistDB).
 
@@ -81,7 +81,7 @@ Andreas Fischer, Andreas Keller, Volkmar Frinken, and Horst Bunke · 2026
 {{< dataset "saint-gall" >}}
 ## Saint Gall Database
 
-Andreas Fischer, Volkmar Frinken, Alicia Fornes, and Horst Bunke · 2026
+Andreas Fischer, Volkmar Frinken, Alicia Fornes, and Horst Bunke · 2011
 
 9th-century Latin manuscript written in Carolingian script. Part of the IAM Historical Document Database (IAM-HistDB).
 
