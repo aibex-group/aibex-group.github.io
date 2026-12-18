@@ -43,6 +43,16 @@ previews:
       alt: IAM sample showing a handwritten form and examples of extracted text and words
       width: 640
       height: 275
+  iam-ondb:
+    - src: datasets/iam-ondb.png
+      alt: Four lines of English handwriting captured on a whiteboard
+      width: 543
+      height: 205
+  iam-ondo:
+    - src: datasets/iam-ondo.png
+      alt: Handwritten notes and diagrams with a sketch of a car
+      width: 1248
+      height: 1128
 ---
 
 # Datasets
@@ -86,6 +96,26 @@ Andreas Fischer, Volkmar Frinken, Alicia Fornes, and Horst Bunke · 2011
 9th-century Latin manuscript written in Carolingian script. Part of the IAM Historical Document Database (IAM-HistDB).
 
 - [Download Saint Gall on Zenodo](https://doi.org/10.5281/zenodo.25325301)
+{{< /dataset >}}
+
+{{< dataset "iam-ondo" >}}
+## IAM Online Document Database (IAMonDo)
+
+Emanuel Indermühle, Marcus Liwicki, and Horst Bunke · 2010
+
+Documents recorded with a digital pen that combine handwritten text with drawings, diagrams, and other non-text elements.
+
+- [Download IAMonDo on Zenodo](https://zenodo.org/records/19950385)
+{{< /dataset >}}
+
+{{< dataset "iam-ondb" >}}
+## IAM On-Line Handwriting Database (IAM-OnDB)
+
+Marcus Liwicki and Horst Bunke · 2005
+
+English handwriting captured on a whiteboard, with transcriptions, digital pen strokes, and text line images.
+
+- [Download IAM-OnDB on Zenodo](https://zenodo.org/records/19949738)
 {{< /dataset >}}
 
 {{< dataset "iam-db" >}}
