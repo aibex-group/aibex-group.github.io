@@ -1,6 +1,6 @@
 ---
 title: "Datasets"
-description: "Handwriting recognition and writer retrieval datasets from AIBEX and the former FKI collection at the University of Bern."
+description: "Handwriting recognition and writer retrieval datasets, including BullingerDB, IAM-HistDB, and IAM-DB."
 previews:
   bullinger:
     - src: theses/peer-wa1.png
@@ -23,11 +23,26 @@ previews:
       alt: Latin handwriting from Bullinger letter 6
       width: 820
       height: 52
-  iam-histdb:
-    - src: datasets/iam-histdb.webp
-      alt: Latin text with a red initial from the Saint Gall collection
-      width: 720
-      height: 137
+  parzival:
+    - src: datasets/parzival.webp
+      alt: Middle High German handwriting surrounding an illuminated initial
+      width: 820
+      height: 306
+  washington:
+    - src: datasets/washington.png
+      alt: "Handwritten heading reading Letters, Orders and Instructions, October 1755"
+      width: 1598
+      height: 120
+  saint-gall:
+    - src: datasets/saint-gall.webp
+      alt: Latin handwriting with a large decorated initial
+      width: 820
+      height: 275
+  iam-db:
+    - src: datasets/iam-db.webp
+      alt: IAM sample showing a handwritten form and examples of extracted text and words
+      width: 640
+      height: 275
 ---
 
 # Datasets
@@ -43,18 +58,42 @@ A benchmark for handwritten text recognition and writer retrieval based on Heinr
 - [Read the paper](https://arxiv.org/abs/2605.30235)
 {{< /dataset >}}
 
-## FKI dataset
+{{< dataset "parzival" >}}
+## Parzival Database
 
-The IAM Historical Document Database was previously hosted by the FKI, the Research Group on Computer Vision and Artificial Intelligence at [INF](https://www.inf.unibe.ch/), [University of Bern](https://www.unibe.ch/) (© FKI).
+Andreas Fischer, Andreas Keller, Volkmar Frinken, and Horst Bunke · 2026
 
-{{< dataset "iam-histdb" >}}
-### IAM Historical Document Database (IAM-HistDB)
+Middle High German manuscript of *Parzival* from the 13th century. Part of the IAM Historical Document Database (IAM-HistDB).
 
-Andreas Fischer, Volkmar Frinken, Andreas Keller, Alicia Fornes, and Horst Bunke · 2010
+- [Download Parzival on Zenodo](https://doi.org/10.5281/zenodo.25324325)
+{{< /dataset >}}
 
-Handwritten historical manuscripts and reference transcriptions from the Saint Gall, Parzival, and Washington collections.
+{{< dataset "washington" >}}
+## Washington Database
 
-**Coming soon on Zenodo.**
+Andreas Fischer, Andreas Keller, Volkmar Frinken, and Horst Bunke · 2026
 
-- [IAM-HistDB information from FKI](https://fki.tic.heia-fr.ch/databases/iam-historical-document-database)
+18th-century English handwriting from the George Washington Papers. Part of the IAM Historical Document Database (IAM-HistDB).
+
+- [Download Washington on Zenodo](https://doi.org/10.5281/zenodo.25323940)
+{{< /dataset >}}
+
+{{< dataset "saint-gall" >}}
+## Saint Gall Database
+
+Andreas Fischer, Volkmar Frinken, Alicia Fornes, and Horst Bunke · 2026
+
+9th-century Latin manuscript written in Carolingian script. Part of the IAM Historical Document Database (IAM-HistDB).
+
+- [Download Saint Gall on Zenodo](https://doi.org/10.5281/zenodo.25325301)
+{{< /dataset >}}
+
+{{< dataset "iam-db" >}}
+## IAM Handwriting Database (IAM-DB)
+
+Urs-Viktor Marti and Horst Bunke · 2002
+
+A standalone dataset of scanned English handwriting with annotations at the form, line, and word levels.
+
+- [Download IAM-DB on Zenodo](https://zenodo.org/records/19003721)
 {{< /dataset >}}
